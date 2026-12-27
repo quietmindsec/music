@@ -1,4 +1,4 @@
-// Reproductor de música — Vampy Music
+// Reproductor de música — Quiet Mind Music
 // Usa la API oficial de YouTube IFrame para reproducir las listas.
 // Modo aleatorio = player.setShuffle(true/false) de YouTube.
 

@@ -1,4 +1,4 @@
-# Vampy Music · Reproductor
+# Quiet Mind Music · Reproductor
 
 Reproductor de música en HTML, CSS y JavaScript que reproduce listas de YouTube Music con la API oficial de YouTube IFrame.
 
@@ -19,7 +19,7 @@ Reproductor de música en HTML, CSS y JavaScript que reproduce listas de YouTube
 ## Archivos
 
 - `index.html` — estructura del reproductor
-- `style.css` — diseño oscuro estilo VSEC-MX
+- `style.css` — diseño oscuro estilo Quiet Mind Sec
 - `app.js` — lógica del reproductor (API de YouTube IFrame)
 - `playlists.js` — las dos listas con sus canciones
 
@@ -27,4 +27,4 @@ Reproductor de música en HTML, CSS y JavaScript que reproduce listas de YouTube
 
 Abre `index.html` en el navegador, o actívalo con GitHub Pages desde la configuración del repositorio (rama `main`, carpeta raíz) para tenerlo en vivo.
 
-VAMPY SECURITY — VSEC-MX © 2026
+QUIET MIND SEC © 2026
